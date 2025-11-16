@@ -1,0 +1,144 @@
+═══════════════════════════════════════════════════════════════
+  FREELANCEHUB - QUICK COMMANDS REFERENCE
+═══════════════════════════════════════════════════════════════
+
+📍 LOCATION: C:\Users\Ajay\OneDrive\Desktop\Freelance_Job_System
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 START THE SERVER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+python manage.py runserver
+
+Then visit: http://127.0.0.1:8000/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔗 IMPORTANT URLS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Home Page:         http://127.0.0.1:8000/
+Login:             http://127.0.0.1:8000/accounts/login/
+Register:          http://127.0.0.1:8000/accounts/register/
+Forgot Password:   http://127.0.0.1:8000/accounts/password-reset/
+Admin Panel:       http://127.0.0.1:8000/admin/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+👤 CREATE ADMIN USER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+python manage.py createsuperuser
+
+Follow prompts:
+- Username: admin
+- Email: admin@example.com
+- Password: (your choice)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔧 USEFUL COMMANDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Check for issues:
+  python manage.py check
+
+Make migrations:
+  python manage.py makemigrations
+
+Apply migrations:
+  python manage.py migrate
+
+Collect static files:
+  python manage.py collectstatic
+
+Create superuser:
+  python manage.py createsuperuser
+
+Open Django shell:
+  python manage.py shell
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📦 INSTALL/REINSTALL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Install dependencies:
+  pip install -r requirements.txt
+
+Update Django:
+  pip install --upgrade Django
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🗄️ DATABASE COMMANDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Reset database (DELETE ALL DATA):
+  del db.sqlite3
+  python manage.py migrate
+
+View all users in shell:
+  python manage.py shell
+  >>> from accounts.models import User
+  >>> User.objects.all()
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 TESTING WORKFLOW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Start server:
+   python manage.py runserver
+
+2. Open browser: http://127.0.0.1:8000/
+
+3. Test Registration:
+   - Click "Get Started"
+   - Click "Create Account"
+   - Fill form and register
+
+4. Test Login:
+   - Logout if needed
+   - Go to login page
+   - Login with credentials
+
+5. Test Password Reset:
+   - Click "Forgot Password?"
+   - Enter email
+   - Check console for reset link
+   - Click link and reset password
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🐛 TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Static files not loading:
+  python manage.py collectstatic --noinput
+
+Port already in use:
+  python manage.py runserver 8001
+
+Module not found:
+  pip install -r requirements.txt
+
+Migration issues:
+  python manage.py migrate --run-syncdb
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📚 DOCUMENTATION FILES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+README.md          - Full documentation
+QUICKSTART.md      - Quick start guide
+PROJECT_SUMMARY.md - Project overview
+COMMANDS.txt       - This file
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ PROJECT STATUS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Django installed
+✅ Database migrated
+✅ All files created
+✅ Ready to run!
+
+NEXT STEP: python manage.py runserver
+
+═══════════════════════════════════════════════════════════════
+  Made with Django & ❤️
+═══════════════════════════════════════════════════════════════

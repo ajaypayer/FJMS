@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applications - FreelanceHub</title>
+    <link rel="stylesheet" href="static/css/dashboard.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-left">
+                <div class="logo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/>
+                        <path d="M3 9h18M9 3v18" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    <span>FreelanceHub</span>
+                </div>
+                <span class="breadcrumb">/ Client Dashboard</span>
+            </div>
+            <div class="header-right">
+                <button class="logout-btn" onclick="logout()">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Logout
+                </button>
+            </div>
+        </header>
+
+        <div class="dashboard-main">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <nav class="sidebar-nav">
+                    <a href="client_dashboard.html" class="nav-item">My Posted Jobs</a>
+                    <a href="client_post_job.html" class="nav-item">Post a Job</a>
+                    <a href="client_applications.html" class="nav-item active">Applications</a>
+                    <a href="client_messages.html" class="nav-item">Messages</a>
+                    <a href="client_profile.html" class="nav-item">Profile</a>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="content">
+                <div class="content-header">
+                    <h1>Applications</h1>
+                    <p class="content-subtitle">Review proposals from freelancers for your job postings</p>
+                </div>
+
+                <div class="applications-list">
+                    <!-- Application Card 1 -->
+                    <div class="application-card">
+                        <div class="application-header">
+                            <div class="applicant-info">
+                                <div class="avatar">SJ</div>
+                                <div>
+                                    <h3 class="applicant-name">Sarah Johnson</h3>
+                                    <p class="applied-for">Applied for: React Developer for E-commerce Site</p>
+                                </div>
+                            </div>
+                            <span class="status-badge status-pending">pending</span>
+                        </div>
+                        <div class="application-body">
+                            <p class="proposal-text">I have 5+ years of experience building e-commerce platforms with React...</p>
+                            <div class="application-details">
+                                <p><strong>Rate:</strong> ₹4,000/hr</p>
+                                <p><strong>Submitted:</strong> 2025-10-05</p>
+                            </div>
+                        </div>
+                        <div class="application-actions">
+                            <button class="btn-secondary">View Profile</button>
+                            <button class="btn-danger">Decline</button>
+                            <button class="btn-primary">Accept</button>
+                        </div>
+                    </div>
+
+                    <!-- Application Card 2 -->
+                    <div class="application-card">
+                        <div class="application-header">
+                            <div class="applicant-info">
+                                <div class="avatar">MC</div>
+                                <div>
+                                    <h3 class="applicant-name">Michael Chen</h3>
+                                    <p class="applied-for">Applied for: React Developer for E-commerce Site</p>
+                                </div>
+                            </div>
+                            <span class="status-badge status-pending">pending</span>
+                        </div>
+                        <div class="application-body">
+                            <p class="proposal-text">Experienced full-stack developer specializing in React and Node.js...</p>
+                            <div class="application-details">
+                                <p><strong>Rate:</strong> ₹3,600/hr</p>
+                                <p><strong>Submitted:</strong> 2025-10-04</p>
+                            </div>
+                        </div>
+                        <div class="application-actions">
+                            <button class="btn-secondary">View Profile</button>
+                            <button class="btn-danger">Decline</button>
+                            <button class="btn-primary">Accept</button>
+                        </div>
+                    </div>
+
+                    <!-- Application Card 3 -->
+                    <div class="application-card">
+                        <div class="application-header">
+                            <div class="applicant-info">
+                                <div class="avatar">EW</div>
+                                <div>
+                                    <h3 class="applicant-name">Emma Wilson</h3>
+                                    <p class="applied-for">Applied for: UI/UX Designer for Mobile App</p>
+                                </div>
+                            </div>
+                            <span class="status-badge status-accepted">accepted</span>
+                        </div>
+                        <div class="application-body">
+                            <p class="proposal-text">Creative UI/UX designer with expertise in mobile app design...</p>
+                            <div class="application-details">
+                                <p><strong>Rate:</strong> ₹3,000/hr</p>
+                                <p><strong>Submitted:</strong> 2025-10-03</p>
+                            </div>
+                        </div>
+                        <div class="application-actions">
+                            <button class="btn-secondary">View Profile</button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="static/js/dashboard.js"></script>
+</body>
+</html>

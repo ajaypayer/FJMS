@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Settings - FreelanceHub</title>
+    <link rel="stylesheet" href="static/css/dashboard.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-left">
+                <div class="logo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/>
+                        <path d="M3 9h18M9 3v18" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    <span>FreelanceHub</span>
+                </div>
+                <span class="breadcrumb">/ Client Dashboard</span>
+            </div>
+            <div class="header-right">
+                <button class="logout-btn" onclick="logout()">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Logout
+                </button>
+            </div>
+        </header>
+
+        <div class="dashboard-main">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <nav class="sidebar-nav">
+                    <a href="client_dashboard.html" class="nav-item">My Posted Jobs</a>
+                    <a href="client_post_job.html" class="nav-item">Post a Job</a>
+                    <a href="client_applications.html" class="nav-item">Applications</a>
+                    <a href="client_messages.html" class="nav-item">Messages</a>
+                    <a href="client_profile.html" class="nav-item active">Profile</a>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="content profile-content">
+                <div class="content-header">
+                    <h1>Profile Settings</h1>
+                    <p class="content-subtitle">Manage your account information and preferences</p>
+                </div>
+
+                <div class="profile-form-container">
+                    <!-- Personal Information Section -->
+                    <div class="profile-section">
+                        <h2 class="section-title">Personal Information</h2>
+                        <p class="section-subtitle">Update your personal details</p>
+
+                        <form id="profileForm" class="profile-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="fullName">Full Name</label>
+                                    <input type="text" id="fullName" name="fullName" value="John Doe">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" value="john.doe@example.com">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="company">Company</label>
+                                    <input type="text" id="company" name="company" value="Tech Innovations Inc.">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="phone">Phone</label>
+                                    <input type="tel" id="phone" name="phone" value="+91 99807 65432">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="location">Location</label>
+                                <input type="text" id="location" name="location" value="Bangalore, Karnataka">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bio">Bio</label>
+                                <textarea id="bio" name="bio" rows="4">Founder and CEO looking for talented freelancers to help grow our business.</textarea>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn-primary">Save Changes</button>
+                                <button type="button" class="btn-secondary">Cancel</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="static/js/dashboard.js"></script>
+</body>
+</html>
